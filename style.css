@@ -1,0 +1,160 @@
+/* GLOBAL */
+.root {
+    -fx-background-color: #f4f7fb;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial;
+}
+
+/* SIDEBAR */
+.sidebar {
+    -fx-background-color: #192734;
+    -fx-padding: 28 18;
+    -fx-min-width: 180px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 6, 0, 0, 2);
+}
+
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 0 20 0;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255,255,255,0.92);
+    -fx-padding: 10 12;
+    -fx-font-size: 15px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255,255,255,0.03);
+}
+
+/* SECTION TITLE */
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #2b3b44;
+    -fx-padding: 6 0 6 6;
+}
+
+/* INPUT FIELDS */
+.input-field {
+    -fx-background-color: white;
+    -fx-padding: 8;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e6ec;
+    -fx-border-width: 1;
+}
+
+/* BUTTONS */
+.action-button {
+    -fx-background-color: linear-gradient(#4aa0f7, #2a80d6);
+    -fx-text-fill: white;
+    -fx-padding: 10 18;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.06), 6, 0, 0, 2);
+    -fx-font-weight: 600;
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(#65b7ff, #2f8ede);
+}
+
+.delete-button {
+    -fx-background-color: linear-gradient(#ff7262, #e0443f);
+}
+
+.delete-button:hover {
+    -fx-background-color: linear-gradient(#ff8a78, #e35a49);
+}
+
+/* TABLE */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(#f2f5f9, #e9eef5);
+}
+
+.table-view .column-header, .table-view .column-header .label {
+    -fx-font-weight: 700;
+    -fx-text-fill: #22313f;
+    -fx-font-size: 13px;
+}
+
+/* TABLE ROW SELECT */
+.table-row-cell:selected {
+    -fx-background-color: rgba(74,131,245,0.15);
+}
+
+/* CARD SHADOW (used for dashboard cards) */
+.box {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.06), 10, 0, 0, 4);
+}
+
+/* ---------- FORM CARD ---------- */
+.form-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 14;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 18, 0, 0, 6);
+}
+
+/* ---------- PHOTO / ADOPTION CARD ---------- */
+.photo-card {
+    -fx-background-color: #f9fbff;
+    -fx-background-radius: 12;
+    -fx-padding: 16;
+    -fx-border-color: #e3e9f1;
+    -fx-border-radius: 12;
+}
+
+/* ---------- IMAGE ---------- */
+.image-view {
+    -fx-border-color: #d0d8e6;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+/* ---------- INPUTS ---------- */
+.input-field {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #dbe3ee;
+    -fx-padding: 8 12;
+}
+
+/* ---------- BUTTONS ---------- */
+.action-button {
+    -fx-background-radius: 10;
+    -fx-background-color: linear-gradient(to right, #4a90e2, #357abd);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 18;
+}
+
+.action-button:hover {
+    -fx-opacity: 0.92;
+}
+
+/* ---------- TITLES ---------- */
+.section-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.sub-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
